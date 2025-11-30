@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: rgb(31, 33, 54);
+}
+.head {
+    display: flex;
+  /* Центрирует блок по горизонтали */
+  justify-content: center;
+  /* Центрирует блок по вертикали */
+  align-items: center;
+    height: 100vh; 
+    width: 100vw;
+}
+
+/* Стилизация кнопки */
+
+.but {
+     display: flex;
+  /* Центрирует блок по горизонтали */
+  justify-content: center;
+  /* Центрирует блок по вертикали */
+  align-items: center;
+    text-decoration: none;
+    background-color: rgb(19, 145, 71);
+    height: 15%;
+    width: 60%;
+    color: chartreuse;
+    border-style: solid;
+    border-width: 3px;
+    border-color: rgb(235, 211, 211);
+    border-radius: 10px;
+    transition: 1s;
+    font-size: 70px;
+}
+
+.but:hover {
+    display: flex;
+  /* Центрирует блок по горизонтали */
+  justify-content: center;
+  /* Центрирует блок по вертикали */
+  align-items: center;
+    text-decoration: none;
+    background-color: rgb(31, 179, 92);
+    height: 20%;
+    width: 65%;
+    color: rgb(235, 243, 226);
+    border-style: solid;
+    border-width: 4px;
+    border-color: rgb(253, 250, 250);
+    border-radius: 10px;
+    transition: 1s;
+    font-size: 75px;
+    cursor: pointer;
+}

@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: rgb(102, 13, 105);
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/* шапка сайта ----------------------------------------------------------------*/
+
+.header {
+    position: fixed;
+    top: 3px;          /* Прижимает блок к верхнему краю (3 пикселей от верха) */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    border-radius: 10px;
+    height: 50px;
+    background-color: rgb(142, 22, 146);
+}
+
+/* пункты меню --------------------------------------------------------------*/
+
+.item {
+    color: white;
+    padding: 4px 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 15px;
+    transition: 1s;
+}
+
+.item:hover{
+    background-color: rgb(155, 155, 242);
+    color:rgb(15, 16, 40);
+    transition: 1s;
+}
+
+/* эмблема ------------------------------------------------------------*/
+
+.avatar-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.embl {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+
+/* блоки с контентом ---------------------------------------------------------*/
+
+.block1 {
+        margin-top: 60px;
+}
+
+.mirr {
+    color:white;
+    width: 100%;
+
+}
+
+.title {
+    
+    display: flex;
+    justify-content: center;
+    flex-direction: column; /* Располагает элементы вертикально (столбцом) */
+    gap: 15px;             /* Задает равномерное расстояние между блоками */
+    padding: 20px;
+    align-items: center;
+}
+
+
+
+.butt {
+    text-decoration: none;
+    background-color: red;
+    border-radius: 10px;
+    color: aliceblue;
+    margin-top: 20px;
+    padding: 10px 15px;
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.butt:hover {
+    text-decoration: none;
+    background-color: rgb(133, 42, 42);
+    border-radius: 10px;
+    color: aliceblue;
+    margin-top: 20px;
+    padding: 10px 15px;
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.white {
+    background-color: rgb(241, 230, 210);
+    border-radius: 10px;
+    margin: 5px;
+    
+}
+
+.cont {
+    display: flex;
+    justify-content: center;
+  
+}
+.kart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    background-color: rgb(243, 215, 163);
+    width: 300px;  /* Ширина блока 300 пикселей */
+    height: 250px; /* Высота блока 150 пикселей */
+    border-radius: 10px;
+    margin: 20px;
+    padding: 30px;
+
+    box-shadow: -5px 5px 10px #888888;
+}  
+
+.title1 {
+    display: flex;
+    flex-direction: column; /* Располагает элементы вертикально (столбцом) */           /* Задает равномерное расстояние между блоками */
+    align-items: center;
+}
+
+.ikon {
+    display: block;  /* Превращаем изображение в блочный элемент */
+    margin-left: auto; /* Автоматический левый отступ */
+    margin-right: auto;/* Автоматический правый отступ */
+    margin-bottom: 20px;
+    width: 40px;  /* Ширина блока 300 пикселей */
+    height: 40px; /* Высота блока 150 пикселей */
+    box-shadow: -5px 5px 10px #888888;
+}
+
+/* Блок3----------------------------------------------*/
+
+.kart3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    background-color: rgb(145, 22, 150);
+
+    width: 300px;  /* Ширина блока 300 пикселей */
+    height: 200px; /* Высота блока 150 пикселей */
+    border-radius: 10px;
+    margin: 20px;
+    padding: 30px;
+
+    box-shadow: -5px 5px 10px #888888;
+}  
+
+.title2 {
+    color: yellow;
+    display: flex;
+    flex-direction: column; /* Располагает элементы вертикально (столбцом) */           /* Задает равномерное расстояние между блоками */
+    align-items: center;
+}
+
+.title3 {
+    color: white;
+    display: flex;
+    flex-direction: column; /* Располагает элементы вертикально (столбцом) */           /* Задает равномерное расстояние между блоками */
+    align-items: center;
+}
+
+.ikon2 {
+    width: 20px;  /* Ширина блока 300 пикселей */
+    height: auto; /* Высота блока 150 пикселей */
+
+}
+.stroka {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+}
+
+/* блок 4 --------------------------------------*/
+.round {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(102, 13, 105);
+    color: white;
+    font-size: large;
+}
+
+.spis_all {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.block4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 40px;
+   
+}
+
+.spisok {
+    display: flex;
+    justify-content:space-evenly;
+    width: 700px;
+    height: 70px;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: rgb(243, 215, 163);
+    
+
+}
+
+.str {
+    width: 600px;
+}
+
+/* Подвал --------------------------------------------------------------*/
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    gap: 20px;
+    padding: 20px;
+}
+
+.foot {
+    width: 60%;
+    text-align: center;
+}
